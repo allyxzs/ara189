@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" role="img" aria-label="Peso por lixeira na demonstração">
+<rect width="880" height="430" fill="#07120a"/><text x="40" y="46" font-family="sans-serif" font-size="24" font-weight="700" fill="#f2fbe9">ARA 189 · para onde vai a faxina de sábado</text>
+<text x="40" y="74" font-family="sans-serif" font-size="15" fill="#a9c79a">peso por lixeira (kg) · desvio do aterro: 87.69%</text>
+<text x="40" y="124" font-family="sans-serif" font-size="15" fill="#e6f5d8">marrom</text>
+<rect x="360" y="104" width="430" height="26" rx="13" fill="#a16207"/>
+<text x="802" y="123" font-family="sans-serif" font-size="15" font-weight="700" fill="#f2fbe9">3.1 kg</text>
+<text x="40" y="168" font-family="sans-serif" font-size="15" fill="#e6f5d8">verde</text>
+<rect x="360" y="148" width="333" height="26" rx="13" fill="#22c55e"/>
+<text x="705" y="167" font-family="sans-serif" font-size="15" font-weight="700" fill="#f2fbe9">2.4 kg</text>
+<text x="40" y="212" font-family="sans-serif" font-size="15" fill="#e6f5d8">azul</text>
+<rect x="360" y="192" width="250" height="26" rx="13" fill="#3b82f6"/>
+<text x="622" y="211" font-family="sans-serif" font-size="15" font-weight="700" fill="#f2fbe9">1.8 kg</text>
+<text x="40" y="256" font-family="sans-serif" font-size="15" fill="#e6f5d8">cinza (lixo comum)</text>
+<rect x="360" y="236" width="125" height="26" rx="13" fill="#9ca3af"/>
+<text x="497" y="255" font-family="sans-serif" font-size="15" font-weight="700" fill="#f2fbe9">0.9 kg</text>
+<text x="40" y="300" font-family="sans-serif" font-size="15" fill="#e6f5d8">vermelha</text>
+<rect x="360" y="280" width="90" height="26" rx="13" fill="#ef4444"/>
+<text x="462" y="299" font-family="sans-serif" font-size="15" font-weight="700" fill="#f2fbe9">0.65 kg</text>
+<text x="40" y="344" font-family="sans-serif" font-size="15" fill="#e6f5d8">amarela</text>
+<rect x="360" y="324" width="58" height="26" rx="13" fill="#eab308"/>
+<text x="430" y="343" font-family="sans-serif" font-size="15" font-weight="700" fill="#f2fbe9">0.42 kg</text>
+<text x="40" y="388" font-family="sans-serif" font-size="15" fill="#e6f5d8">cinza (lixo comum) — contaminado, não recicla</text>
+<rect x="360" y="368" width="42" height="26" rx="13" fill="#3b82f6"/>
+<text x="414" y="387" font-family="sans-serif" font-size="15" font-weight="700" fill="#f2fbe9">0.3 kg</text>
+<text x="40" y="432" font-family="sans-serif" font-size="15" fill="#e6f5d8">ponto de coleta especial</text>
+<rect x="360" y="412" width="25" height="26" rx="13" fill="#a855f7"/>
+<text x="397" y="431" font-family="sans-serif" font-size="15" font-weight="700" fill="#f2fbe9">0.18 kg</text>
+</svg>
