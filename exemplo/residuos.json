@@ -1,0 +1,14 @@
+{
+  "itens": [
+    {"nome": "jornais e caixas de papelão", "material": "papel", "peso_g": 1800},
+    {"nome": "garrafas PET e potes", "material": "plástico", "peso_g": 650},
+    {"nome": "garrafas de vidro", "material": "vidro", "peso_g": 2400},
+    {"nome": "latinhas de alumínio", "material": "metal", "peso_g": 420},
+    {"nome": "cascas e restos de comida", "material": "orgânico", "peso_g": 3100},
+    {"nome": "pilhas usadas", "material": "eletrônico", "peso_g": 180},
+    {"nome": "caixa de pizza engordurada", "material": "papel", "peso_g": 300, "contaminado": true},
+    {"nome": "fraldas e papel higiênico", "material": "rejeito", "peso_g": 900}
+  ],
+  "consumo_agua_litros_dia": 620,
+  "pessoas": 4
+}
