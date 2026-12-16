@@ -1,0 +1,15 @@
+{
+  "name": "ara189-meio-ambiente-essencial",
+  "version": "1.0.0",
+  "description": "Reciclagem, água e consumo responsável: separe nas lixeiras certas e meça sua pegada, tudo local.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
